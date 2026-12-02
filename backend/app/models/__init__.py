@@ -1,0 +1,31 @@
+from app.models.models import (
+    User,
+    Resume,
+    Skill,
+    SkillDependency,
+    UserSkill,
+    JobRole,
+    JobRequirement,
+    SkillGapAnalysis,
+    LearningRoadmap,
+    RoadmapTask,
+    AssessmentAttempt,
+    InterviewSession,
+    CareerAnalytic,
+)
+
+__all__ = [
+    "User",
+    "Resume",
+    "Skill",
+    "SkillDependency",
+    "UserSkill",
+    "JobRole",
+    "JobRequirement",
+    "SkillGapAnalysis",
+    "LearningRoadmap",
+    "RoadmapTask",
+    "AssessmentAttempt",
+    "InterviewSession",
+    "CareerAnalytic",
+]
